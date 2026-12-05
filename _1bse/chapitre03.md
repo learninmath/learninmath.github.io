@@ -1,7 +1,7 @@
 ---
 layout: chapitre
 chapter: 3
-title: "Barycentre"
+title: "Barycentre dans le plan"
 permalink: /1bse/chapitre3/
 ---
 
