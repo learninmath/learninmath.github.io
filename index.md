@@ -19,7 +19,7 @@ permalink: /
 <i class="fa-solid fa-file-pdf"></i>
 </a>. -->
 
-- Devoir surveillé 2: le samedi 19/12/2026.
+- Devoir surveillé 2: le samedi 02/01/2026.
 
 ## Annonces 1BSE (3, 4 et 5)
 
