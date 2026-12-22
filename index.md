@@ -32,7 +32,7 @@ permalink: /
 - Correction du devoir libre 2
 <a href="{{ site.url }}{{ site.baseurl }}/1bse/DL2-corr.pdf" target="_blank">
 <i class="fa-solid fa-file-pdf"></i>
-</a>. -->
+</a>.
 
 - Devoir surveillé 2: le vendredi 25/12/2026 et le samedi 26/12/2026.
 
