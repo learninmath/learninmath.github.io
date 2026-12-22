@@ -29,8 +29,8 @@ permalink: /
 <a href="{{ site.url }}{{ site.baseurl }}/1bse/DL2.pdf" target="_blank">
 <i class="fa-solid fa-file-pdf"></i>
 </a>.
-<!-- - Correction du devoir libre 1
-<a href="{{ site.url }}{{ site.baseurl }}/1bse/DL1-corr.pdf" target="_blank">
+- Correction du devoir libre 2
+<a href="{{ site.url }}{{ site.baseurl }}/1bse/DL2-corr.pdf" target="_blank">
 <i class="fa-solid fa-file-pdf"></i>
 </a>. -->
 
